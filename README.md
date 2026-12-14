@@ -2,7 +2,7 @@
 
 This repo packages Fortify's deliberately insecure **IWA-Java** (Insecure Web App, from [fortify/IWA-Java](https://github.com/fortify/IWA-Java)) as the demo "AOS Banking Application".
 
-- **FoD application:** `AOS Banking Application` (release `main`)
+- **FoD application:** `vdeng-aos-banking-application-cmdb-integration` (release `main`)
 - **UCMDB CI:** AOS Banking Application (`4b306fc82dffe4c8a39af0e4db805791`, `business_application`)
 - **Expected result:** Critical and High findings, so the CI is set to `Vulnerable`
 
